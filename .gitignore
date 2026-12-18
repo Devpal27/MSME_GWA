@@ -1,0 +1,11 @@
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# CSV
+*.csv
+
+# macOS
+.DS_Store
+**/.DS_Store
